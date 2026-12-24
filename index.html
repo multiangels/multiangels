@@ -815,6 +815,46 @@
                 min-width: auto;
             }
         }
+
+        @media (max-width: 768px) {
+            header {
+                position: static;
+            }
+
+            .player-container {
+                margin: 0 -2rem;
+                padding: 0 0 2rem;
+            }
+
+            .player-grid {
+                min-height: 0;
+            }
+
+            .player-wrapper {
+                aspect-ratio: auto;
+                height: 300px;
+                border-width: 0;
+                border-radius: 0;
+            }
+        }
+
+        @media (hover: none) {
+            .stream-info-bar {
+                display: none;
+            }
+        }
+
+        .chat-container[hidden] {
+            display: none;
+        }
+
+        .logo-icon {
+            -webkit-text-fill-color: initial;
+        }
+
+        .version-badge {
+            -webkit-text-fill-color: var(--bg-dark);
+        }
     </style>
 </head>
 <body>
@@ -1926,6 +1966,9 @@
             }
         }
         
+    </script>
+    <script src="/engine.js"></script>
+    <script>
         const app = new MultiAngelsApp();
         
         if ('serviceWorker' in navigator) {
